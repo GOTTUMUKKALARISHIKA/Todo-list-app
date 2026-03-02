@@ -1,0 +1,73 @@
+.todo-list{
+    font-family :Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+h1{
+    font-size: 4rem;
+}
+button{
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+}
+.addbuttons{
+    background-color: #4CAF50;
+}
+.addbuttons:hover{
+    background-color: #336e36;
+}
+.deletebuttons{
+    background-color: #e45252;
+}
+.deletebuttons:hover{
+    background-color: #752121;
+}
+.upbuttons{
+    background-color: #4a90e2;
+}
+.upbuttons:hover{
+    background-color: #163d69;
+}
+.downbuttons{
+    background-color: #f39c12;
+}
+.downbuttons:hover{
+    background-color: #b06d0c;
+}
+input[type="text"]{
+    padding: 10px;
+    font-size: 1.5rem;
+    border: 2px solid #1e1d1d;
+    border-radius: 5px;
+    color: black;
+}
+ol{
+    padding: 0;
+}
+li{
+    font-size: 2rem;
+    font-weight : bold;
+    padding: 15px;
+    background-color: white;
+    margin-bottom: 10px;
+    border: 3px solid #1e1d1d;
+    display: flex;
+    text-align: center;
+    border-radius: 10px;
+}
+.text{
+    flex: 1;
+    text-align: left;
+    padding-left: 20px;
+}
+body{
+    background-color: #101010;
+}
+
